@@ -55,6 +55,7 @@ class PublicationMetadata(unittest.TestCase):
         for branch, tag, version in (
             ("appmana/kube-proxy-v1.36.4", "v1.36.4-appmana.post.14-calico-hostprocess", "v1.36.4"),
             ("appmana/kube-proxy-v1.37.2", "v1.37.2-appmana.post.2-calico-hostprocess", "v1.37.2"),
+            ("appmana/kube-proxy-v1.37.4", "v1.37.4-appmana.post.1-calico-hostprocess", "v1.37.4"),
         ):
             with self.subTest(tag=tag):
                 result, values = metadata("tag", tag)
